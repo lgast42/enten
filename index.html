@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zwei Enten</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b3f7f; }
+  body { display: grid; place-items: center; overflow: hidden; }
+  img {
+    width: 100vw; height: 100dvh; object-fit: cover;
+    image-rendering: pixelated; image-rendering: crisp-edges;
+  }
+  /* wide screens: show the whole picture instead of cropping it */
+  @media (min-aspect-ratio: 3/4) { img { object-fit: contain; } }
+</style>
+</head>
+<body>
+  <img src="enten.gif" alt="Zwei weiße Enten schwimmen, von unten gesehen, zwischen Seerosenblättern von rechts unten nach links oben.">
+</body>
+</html>
